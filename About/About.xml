@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Trailblazer Tweak</name>
+	<author>fishundbug</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>调整开拓者飞梭的护盾等级上限与飞行器耐久值。</description>
+	<packageId>fishundbug.TrailblazerTweak</packageId>
+	<modDependencies>
+		<li>
+			<packageId>CN.TrailblazerShuttle</packageId>
+			<displayName>Modifiable Shuttle - Trailblazer</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>CN.TrailblazerShuttle</li>
+	</loadAfter>
+</ModMetaData>

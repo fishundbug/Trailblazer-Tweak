@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- 将飞行器耐久值从 4260 改为 25000 -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="Trailblazer_Shuttle"]/statBases/MaxHitPoints</xpath>
+		<value>
+			<MaxHitPoints>25000</MaxHitPoints>
+		</value>
+	</Operation>
+
+	<!-- 将护盾升级的最大等级从 8 改为 16 -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/Trailblazer.UpgradeDef[defName="TB_Upgrade_Shield"]/maxLevel</xpath>
+		<value>
+			<maxLevel>16</maxLevel>
+		</value>
+	</Operation>
+
+</Patch>
